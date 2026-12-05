@@ -196,3 +196,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# this activity demonstrates file handling in python by creating a student
+# information system that can add, display, search, and update student records.
+# it uses text files to store and retrieve student information, allowing
+# records to remain saved even after the program is closed.
