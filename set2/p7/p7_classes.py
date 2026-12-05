@@ -54,4 +54,66 @@ class Student:
 
         if course.strip():
             self.course = course.strip()
-            
+
+
+# represents a section that manages multiple student objects
+class Section:
+    # initializes the section information and student list
+    def __init__(self, section_name):
+        self.section_name = section_name
+        self.students = []
+
+    # adds a student object to the section
+    def add_student(self, student):
+        self.students.append(student)
+        print(f"{student.name} added to {self.section_name}.")
+
+    # displays all students belonging to the section
+    def display_students(self):
+        print(f"\n========== {self.section_name} STUDENTS ==========")
+
+        if not self.students:
+            print("No students in this section.")
+            return
+
+        for student in self.students:
+            print()
+            student.display_student()
+            print("-------------------------------------")
+
+
+# creates student objects and demonstrates how the classes work together
+def main():
+    section = Section("BSIT 4B")
+    subject = Subject("ELEC4", "PYTHON PROGRAMMING", 3)
+
+    print("\n========== SUBJECT INFORMATION ==========")
+    subject.display_subject()
+
+    student1 = Student("2026-001", "Lee Harvey Munar", "BSIT", 92)
+    student2 = Student("2026-002", "Arwind Santos", "BSIT", 88)
+    student3 = Student("2026-003", "Pedro Penduko", "BSIT", 85)
+
+    section.add_student(student1)
+    section.add_student(student2)
+    section.add_student(student3)
+
+    print("\n========== UPDATING STUDENT ==========")
+
+    student2.update_student("Arwind Santos", "BSIT")
+    student2.set_grade(86)
+
+    print("Student record updated successfully!")
+
+    section.display_students()
+
+
+if __name__ == "__main__":
+    main()
+
+
+# this activity demonstrates object-oriented programming through related
+# classes that represent students, subjects, and sections. each student
+# stores personal information and uses methods to display and update records.
+# private attributes and validation help protect student grade information.
+# the section class manages multiple student objects in one collection.
