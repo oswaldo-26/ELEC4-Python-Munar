@@ -46,3 +46,29 @@ class Teacher(Person):
             f"I teach {self.subject} and have "
             f"{self.years_experience} years of experience."
         )
+
+# creates different person objects and demonstrates polymorphism
+def main():
+    people = [
+        Person("Mark Munar", 45),
+        Student("Lee Harvey Munar", 21, "23-LN-5734", "BSIT"),
+        Teacher("Mr. Dimaculangan", 38, "Life and Works of Rizal", 5)
+    ]
+
+    print("========== PERSON INTRODUCTIONS ==========")
+
+    for person in people:
+        person.introduce()
+
+
+# runs the main function
+if __name__ == "__main__":
+    main()
+
+
+# this program demonstrates inheritance because student and teacher inherit
+# the common name and age attributes from the person parent class.
+# both child classes use super().__init__() to initialize these shared attributes.
+# each child class overrides the introduce() method to provide its own message.
+# polymorphism is shown by storing different objects in one list and calling
+# introduce() on each object using the same loop.
