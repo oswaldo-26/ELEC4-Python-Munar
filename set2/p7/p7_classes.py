@@ -1,3 +1,9 @@
+# name: your full name
+# section: your section
+# course: ELEC 4 - Python Programming
+# activity: P7 - Student Management System with Classes
+# date: december 5, 2026
+
 # represents a subject in the school system
 class Subject:
     # initializes the subject information

@@ -1,3 +1,9 @@
+# name: your full name
+# section: your section
+# course: ELEC 4 - Python Programming
+# activity: P7 - Student Management System with Classes
+# date: december 5, 2026
+
 # factorial function
 # base case: returns 1 when n is 0 or 1
 # recursive call: multiplies n by factorial of n - 1
