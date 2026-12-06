@@ -1,7 +1,7 @@
 # name: your full name
 # section: your section
 # course: ELEC 4 - Python Programming
-# activity: P7 - Student Management System with Classes
+# activity: P6 - Recursion Toolkit
 # date: december 5, 2026
 
 # factorial function
